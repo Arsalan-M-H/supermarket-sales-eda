@@ -47,5 +47,4 @@ Workbooks
   
 Visualisations
 -	Houses the .twb Tableau file as well as links to the visualisation on Tableau Public.
-<img width="468" height="641" alt="image" src="https://github.com/user-attachments/assets/1434049f-d5fe-4f3c-890e-28d8308bfc50" />
 
